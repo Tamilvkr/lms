@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learning Management System</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div id="login" class="card">
+      <h2>Student Login</h2>
+      <input type="text" id="username" placeholder="Enter your name"/>
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard" class="card hidden">
+      <h2>Welcome, <span id="studentName"></span></h2>
+      <button onclick="showAdminPanel()">Admin Panel</button>
+      <button onclick="showLessons()">View Lessons</button>
+      <button onclick="showQuiz()">Take Quiz</button>
+      <button onclick="showProgress()">Progress Tracker</button>
+    </div>
+
+    <div id="adminPanel" class="card hidden">
+      <h3>Admin Panel</h3>
+      <input type="text" id="courseTitle" placeholder="Course Title"/>
+      <input type="text" id="courseMaterial" placeholder="Material Link"/>
+      <button onclick="addCourse()">Add Course</button>
+      <ul id="courseList"></ul>
+    </div>
+
+    <div id="lessonViewer" class="card hidden">
+      <h3>Lessons</h3>
+      <ul id="lessonList"></ul>
+    </div>
+
+    <div id="quizModule" class="card hidden">
+      <h3>Quiz</h3>
+      <div id="quizContainer"></div>
+      <button onclick="submitQuiz()">Submit Quiz</button>
+    </div>
+
+    <div id="progressTracker" class="card hidden">
+      <h3>Progress Tracker</h3>
+      <p id="progressStatus"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
